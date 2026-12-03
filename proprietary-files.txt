@@ -395,6 +395,7 @@ vendor/lib/liblistensoundmodel2.so
 vendor/lib/libmulawdec.so
 
 # Media
+vendor/etc/seccomp_policy/mediacodec.policy
 vendor/lib/libOmxVideoDSMode.so
 vendor/lib/libOmxVpp.so
 vendor/lib/libmmosal.so
